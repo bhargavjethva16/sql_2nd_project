@@ -1,0 +1,423 @@
+Enter password: *****
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 8
+Server version: 8.0.46 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2026, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> source D:\huddy\main.sql
+Query OK, 1 row affected (0.01 sec)
+
+Database changed
+Query OK, 0 rows affected (0.04 sec)
+
+Query OK, 20 rows affected (0.01 sec)
+Records: 20  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.03 sec)
+
+Query OK, 20 rows affected (0.00 sec)
+Records: 20  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.02 sec)
+
+Query OK, 20 rows affected (0.00 sec)
+Records: 20  Duplicates: 0  Warnings: 0
+
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+| CustomerID | FirstName | LastName  | Email                        | RegistrationDate | OrderID | CustomerID | OrderDate  | TotalAmount |
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+|          1 | Liam      | OConnor   | liam.oconnor@example.com     | 2025-01-12       |       1 |          1 | 2025-01-15 |      149.99 |
+|          2 | Sofia     | Martinez  | sofia.martinez@example.com   | 2025-01-19       |       2 |          2 | 2025-01-22 |       89.50 |
+|          3 | Noah      | Anderson  | noah.anderson@example.com    | 2025-02-03       |       3 |          3 | 2025-02-05 |      234.00 |
+|          4 | Elena     | Rostova   | elena.rostova@example.com    | 2025-02-14       |       4 |          4 | 2025-02-18 |       45.25 |
+|          5 | Lucas     | Bennett   | lucas.bennett@example.com    | 2025-03-01       |       5 |          5 | 2025-03-04 |      512.80 |
+|          6 | Chloe     | Dubois    | chloe.dubois@example.com     | 2025-03-18       |       6 |          6 | 2025-03-20 |      120.00 |
+|          7 | Mateo     | Silva     | mateo.silva@example.com      | 2025-04-05       |       7 |          7 | 2025-04-08 |       67.40 |
+|          8 | Hannah    | Lindqvist | hannah.lindqvist@example.com | 2025-04-22       |       8 |          8 | 2025-04-25 |      310.75 |
+|          9 | Kenji     | Takahashi | kenji.takahashi@example.com  | 2025-05-09       |       9 |          9 | 2025-05-11 |       94.60 |
+|         10 | Amara     | Okafor    | amara.okafor@example.com     | 2025-05-27       |      10 |         10 | 2025-05-29 |      188.90 |
+|         11 | Oliver    | Whitaker  | oliver.whitaker@example.com  | 2025-06-11       |      11 |         11 | 2025-06-14 |       76.15 |
+|         12 | Freja     | Jensen    | freja.jensen@example.com     | 2025-06-25       |      12 |         12 | 2025-06-28 |      425.00 |
+|         13 | Gabriel   | Mendoza   | gabriel.mendoza@example.com  | 2025-07-08       |      13 |         13 | 2025-07-10 |       58.30 |
+|         14 | Nadia     | Kowalski  | nadia.kowalski@example.com   | 2025-07-30       |      14 |         14 | 2025-08-02 |      275.45 |
+|         15 | Ethan     | Brooks    | ethan.brooks@example.com     | 2025-08-15       |      15 |         15 | 2025-08-19 |      132.10 |
+|         16 | Camille   | Laurent   | camille.laurent@example.com  | 2025-09-02       |      16 |         16 | 2025-09-05 |      640.00 |
+|         17 | Soren     | Lindholm  | soren.lindholm@example.com   | 2025-09-19       |      17 |         17 | 2025-09-22 |       39.99 |
+|         18 | Isabella  | Rossi     | isabella.rossi@example.com   | 2025-10-04       |      18 |         18 | 2025-10-07 |      199.50 |
+|         19 | Minjun    | Park      | minjun.park@example.com      | 2025-10-21       |      19 |         19 | 2025-10-24 |      154.20 |
+|         20 | Zara      | AlMansoor | zara.almansoor@example.com   | 2025-11-10       |      20 |         20 | 2025-11-12 |      289.75 |
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+20 rows in set (0.00 sec)
+
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+| CustomerID | FirstName | LastName  | Email                        | RegistrationDate | OrderID | CustomerID | OrderDate  | TotalAmount |
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+|          1 | Liam      | OConnor   | liam.oconnor@example.com     | 2025-01-12       |       1 |          1 | 2025-01-15 |      149.99 |
+|          2 | Sofia     | Martinez  | sofia.martinez@example.com   | 2025-01-19       |       2 |          2 | 2025-01-22 |       89.50 |
+|          3 | Noah      | Anderson  | noah.anderson@example.com    | 2025-02-03       |       3 |          3 | 2025-02-05 |      234.00 |
+|          4 | Elena     | Rostova   | elena.rostova@example.com    | 2025-02-14       |       4 |          4 | 2025-02-18 |       45.25 |
+|          5 | Lucas     | Bennett   | lucas.bennett@example.com    | 2025-03-01       |       5 |          5 | 2025-03-04 |      512.80 |
+|          6 | Chloe     | Dubois    | chloe.dubois@example.com     | 2025-03-18       |       6 |          6 | 2025-03-20 |      120.00 |
+|          7 | Mateo     | Silva     | mateo.silva@example.com      | 2025-04-05       |       7 |          7 | 2025-04-08 |       67.40 |
+|          8 | Hannah    | Lindqvist | hannah.lindqvist@example.com | 2025-04-22       |       8 |          8 | 2025-04-25 |      310.75 |
+|          9 | Kenji     | Takahashi | kenji.takahashi@example.com  | 2025-05-09       |       9 |          9 | 2025-05-11 |       94.60 |
+|         10 | Amara     | Okafor    | amara.okafor@example.com     | 2025-05-27       |      10 |         10 | 2025-05-29 |      188.90 |
+|         11 | Oliver    | Whitaker  | oliver.whitaker@example.com  | 2025-06-11       |      11 |         11 | 2025-06-14 |       76.15 |
+|         12 | Freja     | Jensen    | freja.jensen@example.com     | 2025-06-25       |      12 |         12 | 2025-06-28 |      425.00 |
+|         13 | Gabriel   | Mendoza   | gabriel.mendoza@example.com  | 2025-07-08       |      13 |         13 | 2025-07-10 |       58.30 |
+|         14 | Nadia     | Kowalski  | nadia.kowalski@example.com   | 2025-07-30       |      14 |         14 | 2025-08-02 |      275.45 |
+|         15 | Ethan     | Brooks    | ethan.brooks@example.com     | 2025-08-15       |      15 |         15 | 2025-08-19 |      132.10 |
+|         16 | Camille   | Laurent   | camille.laurent@example.com  | 2025-09-02       |      16 |         16 | 2025-09-05 |      640.00 |
+|         17 | Soren     | Lindholm  | soren.lindholm@example.com   | 2025-09-19       |      17 |         17 | 2025-09-22 |       39.99 |
+|         18 | Isabella  | Rossi     | isabella.rossi@example.com   | 2025-10-04       |      18 |         18 | 2025-10-07 |      199.50 |
+|         19 | Minjun    | Park      | minjun.park@example.com      | 2025-10-21       |      19 |         19 | 2025-10-24 |      154.20 |
+|         20 | Zara      | AlMansoor | zara.almansoor@example.com   | 2025-11-10       |      20 |         20 | 2025-11-12 |      289.75 |
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+20 rows in set (0.00 sec)
+
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+| CustomerID | FirstName | LastName  | Email                        | RegistrationDate | OrderID | CustomerID | OrderDate  | TotalAmount |
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+|          1 | Liam      | OConnor   | liam.oconnor@example.com     | 2025-01-12       |       1 |          1 | 2025-01-15 |      149.99 |
+|          2 | Sofia     | Martinez  | sofia.martinez@example.com   | 2025-01-19       |       2 |          2 | 2025-01-22 |       89.50 |
+|          3 | Noah      | Anderson  | noah.anderson@example.com    | 2025-02-03       |       3 |          3 | 2025-02-05 |      234.00 |
+|          4 | Elena     | Rostova   | elena.rostova@example.com    | 2025-02-14       |       4 |          4 | 2025-02-18 |       45.25 |
+|          5 | Lucas     | Bennett   | lucas.bennett@example.com    | 2025-03-01       |       5 |          5 | 2025-03-04 |      512.80 |
+|          6 | Chloe     | Dubois    | chloe.dubois@example.com     | 2025-03-18       |       6 |          6 | 2025-03-20 |      120.00 |
+|          7 | Mateo     | Silva     | mateo.silva@example.com      | 2025-04-05       |       7 |          7 | 2025-04-08 |       67.40 |
+|          8 | Hannah    | Lindqvist | hannah.lindqvist@example.com | 2025-04-22       |       8 |          8 | 2025-04-25 |      310.75 |
+|          9 | Kenji     | Takahashi | kenji.takahashi@example.com  | 2025-05-09       |       9 |          9 | 2025-05-11 |       94.60 |
+|         10 | Amara     | Okafor    | amara.okafor@example.com     | 2025-05-27       |      10 |         10 | 2025-05-29 |      188.90 |
+|         11 | Oliver    | Whitaker  | oliver.whitaker@example.com  | 2025-06-11       |      11 |         11 | 2025-06-14 |       76.15 |
+|         12 | Freja     | Jensen    | freja.jensen@example.com     | 2025-06-25       |      12 |         12 | 2025-06-28 |      425.00 |
+|         13 | Gabriel   | Mendoza   | gabriel.mendoza@example.com  | 2025-07-08       |      13 |         13 | 2025-07-10 |       58.30 |
+|         14 | Nadia     | Kowalski  | nadia.kowalski@example.com   | 2025-07-30       |      14 |         14 | 2025-08-02 |      275.45 |
+|         15 | Ethan     | Brooks    | ethan.brooks@example.com     | 2025-08-15       |      15 |         15 | 2025-08-19 |      132.10 |
+|         16 | Camille   | Laurent   | camille.laurent@example.com  | 2025-09-02       |      16 |         16 | 2025-09-05 |      640.00 |
+|         17 | Soren     | Lindholm  | soren.lindholm@example.com   | 2025-09-19       |      17 |         17 | 2025-09-22 |       39.99 |
+|         18 | Isabella  | Rossi     | isabella.rossi@example.com   | 2025-10-04       |      18 |         18 | 2025-10-07 |      199.50 |
+|         19 | Minjun    | Park      | minjun.park@example.com      | 2025-10-21       |      19 |         19 | 2025-10-24 |      154.20 |
+|         20 | Zara      | AlMansoor | zara.almansoor@example.com   | 2025-11-10       |      20 |         20 | 2025-11-12 |      289.75 |
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+20 rows in set (0.00 sec)
+
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+| CustomerID | FirstName | LastName  | Email                        | RegistrationDate | OrderID | CustomerID | OrderDate  | TotalAmount |
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+|          1 | Liam      | OConnor   | liam.oconnor@example.com     | 2025-01-12       |       1 |          1 | 2025-01-15 |      149.99 |
+|          2 | Sofia     | Martinez  | sofia.martinez@example.com   | 2025-01-19       |       2 |          2 | 2025-01-22 |       89.50 |
+|          3 | Noah      | Anderson  | noah.anderson@example.com    | 2025-02-03       |       3 |          3 | 2025-02-05 |      234.00 |
+|          4 | Elena     | Rostova   | elena.rostova@example.com    | 2025-02-14       |       4 |          4 | 2025-02-18 |       45.25 |
+|          5 | Lucas     | Bennett   | lucas.bennett@example.com    | 2025-03-01       |       5 |          5 | 2025-03-04 |      512.80 |
+|          6 | Chloe     | Dubois    | chloe.dubois@example.com     | 2025-03-18       |       6 |          6 | 2025-03-20 |      120.00 |
+|          7 | Mateo     | Silva     | mateo.silva@example.com      | 2025-04-05       |       7 |          7 | 2025-04-08 |       67.40 |
+|          8 | Hannah    | Lindqvist | hannah.lindqvist@example.com | 2025-04-22       |       8 |          8 | 2025-04-25 |      310.75 |
+|          9 | Kenji     | Takahashi | kenji.takahashi@example.com  | 2025-05-09       |       9 |          9 | 2025-05-11 |       94.60 |
+|         10 | Amara     | Okafor    | amara.okafor@example.com     | 2025-05-27       |      10 |         10 | 2025-05-29 |      188.90 |
+|         11 | Oliver    | Whitaker  | oliver.whitaker@example.com  | 2025-06-11       |      11 |         11 | 2025-06-14 |       76.15 |
+|         12 | Freja     | Jensen    | freja.jensen@example.com     | 2025-06-25       |      12 |         12 | 2025-06-28 |      425.00 |
+|         13 | Gabriel   | Mendoza   | gabriel.mendoza@example.com  | 2025-07-08       |      13 |         13 | 2025-07-10 |       58.30 |
+|         14 | Nadia     | Kowalski  | nadia.kowalski@example.com   | 2025-07-30       |      14 |         14 | 2025-08-02 |      275.45 |
+|         15 | Ethan     | Brooks    | ethan.brooks@example.com     | 2025-08-15       |      15 |         15 | 2025-08-19 |      132.10 |
+|         16 | Camille   | Laurent   | camille.laurent@example.com  | 2025-09-02       |      16 |         16 | 2025-09-05 |      640.00 |
+|         17 | Soren     | Lindholm  | soren.lindholm@example.com   | 2025-09-19       |      17 |         17 | 2025-09-22 |       39.99 |
+|         18 | Isabella  | Rossi     | isabella.rossi@example.com   | 2025-10-04       |      18 |         18 | 2025-10-07 |      199.50 |
+|         19 | Minjun    | Park      | minjun.park@example.com      | 2025-10-21       |      19 |         19 | 2025-10-24 |      154.20 |
+|         20 | Zara      | AlMansoor | zara.almansoor@example.com   | 2025-11-10       |      20 |         20 | 2025-11-12 |      289.75 |
++------------+-----------+-----------+------------------------------+------------------+---------+------------+------------+-------------+
+20 rows in set (0.00 sec)
+
+Empty set (0.00 sec)
+
++------------+-----------+----------+-----------------+------------+-----------+
+| EmployeeId | FirstName | LastName | Department      | HireDate   | Salary    |
++------------+-----------+----------+-----------------+------------+-----------+
+|          3 | Noah      | Wilson   | Engineering     | 2023-01-10 |  92000.00 |
+|          4 | Emma      | Moore    | Marketing       | 2023-02-20 |  64000.00 |
+|          5 | Jackson   | Taylor   | Finance         | 2021-11-05 |  81000.00 |
+|          7 | Lucas     | Thomas   | Engineering     | 2022-08-22 |  96500.00 |
+|         11 | Ethan     | Martin   | Engineering     | 2021-07-19 | 102000.00 |
+|         13 | Mason     | Garcia   | Finance         | 2022-10-12 |  84000.00 |
+|         14 | Mia       | Martinez | Sales           | 2023-11-27 |  71500.00 |
+|         15 | Caleb     | Robinson | Operations      | 2022-04-04 |  69000.00 |
+|         16 | Harper    | Clark    | Human Resources | 2023-07-10 |  63500.00 |
+|         18 | Evelyn    | Lewis    | Product         | 2021-09-13 |  88500.00 |
++------------+-----------+----------+-----------------+------------+-----------+
+10 rows in set (0.00 sec)
+
++-----------+-----------+
+| All_Years | All_Month |
++-----------+-----------+
+|      2025 |         1 |
+|      2025 |         1 |
+|      2025 |         2 |
+|      2025 |         2 |
+|      2025 |         3 |
+|      2025 |         3 |
+|      2025 |         4 |
+|      2025 |         4 |
+|      2025 |         5 |
+|      2025 |         5 |
+|      2025 |         6 |
+|      2025 |         6 |
+|      2025 |         7 |
+|      2025 |         8 |
+|      2025 |         8 |
+|      2025 |         9 |
+|      2025 |         9 |
+|      2025 |        10 |
+|      2025 |        10 |
+|      2025 |        11 |
++-----------+-----------+
+20 rows in set (0.00 sec)
+
++-------------------+
+| Differnce_In_Days |
++-------------------+
+|               164 |
+|               157 |
+|               143 |
+|               130 |
+|               116 |
+|               100 |
+|                81 |
+|                64 |
+|                48 |
+|                30 |
+|                14 |
+|                 0 |
+|               -12 |
+|               -35 |
+|               -52 |
+|               -69 |
+|               -86 |
+|              -101 |
+|              -118 |
+|              -137 |
++-------------------+
+20 rows in set (0.00 sec)
+
++----------------+
+| Formatted_Date |
++----------------+
+| 15-01-2025     |
+| 22-01-2025     |
+| 05-02-2025     |
+| 18-02-2025     |
+| 04-03-2025     |
+| 20-03-2025     |
+| 08-04-2025     |
+| 25-04-2025     |
+| 11-05-2025     |
+| 29-05-2025     |
+| 14-06-2025     |
+| 28-06-2025     |
+| 10-07-2025     |
+| 02-08-2025     |
+| 19-08-2025     |
+| 05-09-2025     |
+| 22-09-2025     |
+| 07-10-2025     |
+| 24-10-2025     |
+| 12-11-2025     |
++----------------+
+20 rows in set (0.00 sec)
+
++------------------+
+| Full_Name        |
++------------------+
+| Liam OConnor     |
+| Sofia Martinez   |
+| Noah Anderson    |
+| Elena Rostova    |
+| Lucas Bennett    |
+| Chloe Dubois     |
+| Mateo Silva      |
+| Hannah Lindqvist |
+| Kenji Takahashi  |
+| Amara Okafor     |
+| Oliver Whitaker  |
+| Freja Jensen     |
+| Gabriel Mendoza  |
+| Nadia Kowalski   |
+| Ethan Brooks     |
+| Camille Laurent  |
+| Soren Lindholm   |
+| Isabella Rossi   |
+| Minjun Park      |
+| Zara AlMansoor   |
++------------------+
+20 rows in set (0.00 sec)
+
++----------------+
+| Replace_Method |
++----------------+
+| Liam           |
+| Sofia          |
+| Noah           |
+| Elena          |
+| Amara          |
+| Chloe          |
+| Mateo          |
+| Hannah         |
+| Kenji          |
+| Amara          |
+| Oliver         |
+| Freja          |
+| Gabriel        |
+| Nadia          |
+| Ethan          |
+| Camille        |
+| Soren          |
+| Isabella       |
+| Minjun         |
+| Zara           |
++----------------+
+20 rows in set (0.00 sec)
+
++----------------------+---------------------+
+| FirstName_Uppercased | LastName_Lowercased |
++----------------------+---------------------+
+| LIAM                 | oconnor             |
+| SOFIA                | martinez            |
+| NOAH                 | anderson            |
+| ELENA                | rostova             |
+| LUCAS                | bennett             |
+| CHLOE                | dubois              |
+| MATEO                | silva               |
+| HANNAH               | lindqvist           |
+| KENJI                | takahashi           |
+| AMARA                | okafor              |
+| OLIVER               | whitaker            |
+| FREJA                | jensen              |
+| GABRIEL              | mendoza             |
+| NADIA                | kowalski            |
+| ETHAN                | brooks              |
+| CAMILLE              | laurent             |
+| SOREN                | lindholm            |
+| ISABELLA             | rossi               |
+| MINJUN               | park                |
+| ZARA                 | almansoor           |
++----------------------+---------------------+
+20 rows in set (0.00 sec)
+
++------------------------------+
+| TRIM(Email)                  |
++------------------------------+
+| amara.okafor@example.com     |
+| camille.laurent@example.com  |
+| chloe.dubois@example.com     |
+| elena.rostova@example.com    |
+| ethan.brooks@example.com     |
+| freja.jensen@example.com     |
+| gabriel.mendoza@example.com  |
+| hannah.lindqvist@example.com |
+| isabella.rossi@example.com   |
+| kenji.takahashi@example.com  |
+| liam.oconnor@example.com     |
+| lucas.bennett@example.com    |
+| mateo.silva@example.com      |
+| minjun.park@example.com      |
+| nadia.kowalski@example.com   |
+| noah.anderson@example.com    |
+| oliver.whitaker@example.com  |
+| sofia.martinez@example.com   |
+| soren.lindholm@example.com   |
+| zara.almansoor@example.com   |
++------------------------------+
+20 rows in set (0.00 sec)
+
++--------------------+
+| Sum_of_TotalAmount |
++--------------------+
+|            4103.63 |
++--------------------+
+1 row in set (0.00 sec)
+
++---------+------------+------------+-------------+------------------------+
+| OrderID | CustomerID | OrderDate  | TotalAmount | Ranking_of_TotalAmount |
++---------+------------+------------+-------------+------------------------+
+|      17 |         17 | 2025-09-22 |       39.99 |                      1 |
+|       4 |          4 | 2025-02-18 |       45.25 |                      2 |
+|      13 |         13 | 2025-07-10 |       58.30 |                      3 |
+|       7 |          7 | 2025-04-08 |       67.40 |                      4 |
+|      11 |         11 | 2025-06-14 |       76.15 |                      5 |
+|       2 |          2 | 2025-01-22 |       89.50 |                      6 |
+|       9 |          9 | 2025-05-11 |       94.60 |                      7 |
+|       6 |          6 | 2025-03-20 |      120.00 |                      8 |
+|      15 |         15 | 2025-08-19 |      132.10 |                      9 |
+|       1 |          1 | 2025-01-15 |      149.99 |                     10 |
+|      19 |         19 | 2025-10-24 |      154.20 |                     11 |
+|      10 |         10 | 2025-05-29 |      188.90 |                     12 |
+|      18 |         18 | 2025-10-07 |      199.50 |                     13 |
+|       3 |          3 | 2025-02-05 |      234.00 |                     14 |
+|      14 |         14 | 2025-08-02 |      275.45 |                     15 |
+|      20 |         20 | 2025-11-12 |      289.75 |                     16 |
+|       8 |          8 | 2025-04-25 |      310.75 |                     17 |
+|      12 |         12 | 2025-06-28 |      425.00 |                     18 |
+|       5 |          5 | 2025-03-04 |      512.80 |                     19 |
+|      16 |         16 | 2025-09-05 |      640.00 |                     20 |
++---------+------------+------------+-------------+------------------------+
+20 rows in set (0.00 sec)
+
++-------------+--------------+
+| TotalAmount | Discounts    |
++-------------+--------------+
+|      149.99 | 5% Discount  |
+|       89.50 | No Discount  |
+|      234.00 | 5% Discount  |
+|       45.25 | No Discount  |
+|      512.80 | 20% Discount |
+|      120.00 | 5% Discount  |
+|       67.40 | No Discount  |
+|      310.75 | 10% Discount |
+|       94.60 | No Discount  |
+|      188.90 | 5% Discount  |
+|       76.15 | No Discount  |
+|      425.00 | 10% Discount |
+|       58.30 | No Discount  |
+|      275.45 | 5% Discount  |
+|      132.10 | 5% Discount  |
+|      640.00 | 20% Discount |
+|       39.99 | No Discount  |
+|      199.50 | 5% Discount  |
+|      154.20 | 5% Discount  |
+|      289.75 | 5% Discount  |
++-------------+--------------+
+20 rows in set (0.00 sec)
+
++-----------+---------------------+
+| Salary    | Categorazied_Salary |
++-----------+---------------------+
+|  85000.00 | Medium              |
+|  78500.00 | Medium              |
+|  92000.00 | High                |
+|  64000.00 | Medium              |
+|  81000.00 | Medium              |
+|  59500.00 | Medium              |
+|  96500.00 | High                |
+|  68000.00 | Medium              |
+|  62500.00 | Medium              |
+|  76000.00 | Medium              |
+| 102000.00 | High                |
+|  61000.00 | Medium              |
+|  84000.00 | Medium              |
+|  71500.00 | Medium              |
+|  69000.00 | Medium              |
+|  63500.00 | Medium              |
+|  79000.00 | Medium              |
+|  88500.00 | Medium              |
+|  66500.00 | Medium              |
+|  74500.00 | Medium              |
++-----------+---------------------+
+20 rows in set (0.00 sec)
+
+mysql>
+
