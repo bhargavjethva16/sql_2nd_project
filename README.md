@@ -79,7 +79,7 @@ On Windows, you can also run it from Command Prompt or PowerShell:
 
 ```powershell
 mysql -u root -p
-mysql> SOURCE C:/Users/ADNAN/OneDrive/Desktop/Sql/main.sql;
+mysql> SOURCED:\huddy\main.sql
 ```
 
 Alternatively, import the file through a MySQL-capable IDE such as MySQL Workbench.
@@ -93,7 +93,7 @@ Alternatively, import the file through a MySQL-capable IDE such as MySQL Workben
 
 ```sql
 DROP DATABASE IF EXISTS Transformer;
-SOURCE C:/Users/ADNAN/OneDrive/Desktop/Sql/main.sql;
+SOURCE D:\huddy\main.sql
 ```
 
 ## Example Outputs
